@@ -20,21 +20,22 @@
         <canvas id="next-piece" width="120" height="120" aria-label="다음 블록 미리보기"></canvas>
       </div>
 
-      <div class="score-panel">
+      <div class="score-panel" aria-live="polite" aria-atomic="true">
         <h2>점수</h2>
         <p id="score" class="score-value">0</p>
       </div>
-      <div class="score-panel">
+      <div class="score-panel" aria-live="polite" aria-atomic="true">
         <h2>레벨</h2>
         <p id="level" class="score-value">1</p>
       </div>
-      <div class="score-panel">
+      <div class="score-panel" aria-live="polite" aria-atomic="true">
         <h2>라인</h2>
         <p id="lines" class="score-value">0</p>
       </div>
+      <p class="controls-hint">← → 이동 · ↑ 회전 · ↓ 빠른 낙하 · Space 즉시 하강</p>
     </aside>
   </main>
 
-  <script src="script.js"></script>
+  <script type="module" src="script.js"></script>
 </body>
 </html>

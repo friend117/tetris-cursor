@@ -82,6 +82,13 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+.controls-hint {
+  font-size: 0.75rem;
+  line-height: 1.5;
+  color: #666;
+  text-align: center;
+}
+
 /* 모바일: 보드 아래에 정보 패널 배치 */
 @media (max-width: 640px) {
   .game-container {
@@ -109,5 +116,9 @@ body {
 
   #next-piece {
     max-width: 100px;
+  }
+
+  .controls-hint {
+    grid-column: 1 / -1;
   }
 }
