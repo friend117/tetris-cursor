@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>테트리스</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-container">
+    <section class="board-section">
+      <canvas id="game-board" width="300" height="600" aria-label="테트리스 게임 보드"></canvas>
+    </section>
+
+    <aside class="score-section">
+      <h1 class="game-title">TETRIS</h1>
+
+      <div class="next-panel">
+        <h2>다음</h2>
+        <canvas id="next-piece" width="120" height="120" aria-label="다음 블록 미리보기"></canvas>
+      </div>
+
+      <div class="score-panel">
+        <h2>점수</h2>
+        <p id="score" class="score-value">0</p>
+      </div>
+      <div class="score-panel">
+        <h2>레벨</h2>
+        <p id="level" class="score-value">1</p>
+      </div>
+      <div class="score-panel">
+        <h2>라인</h2>
+        <p id="lines" class="score-value">0</p>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --board-width: min(300px, calc(100vw - 2rem));
+  --panel-width: min(160px, calc(100vw - 2rem));
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1a1a2e;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #eee;
+}
+
+.game-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: clamp(1rem, 4vw, 2rem);
+  padding: clamp(1rem, 3vw, 2rem);
+  max-width: 100%;
+}
+
+.board-section {
+  width: var(--board-width);
+  flex-shrink: 0;
+}
+
+#game-board {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 2;
+  background-color: #000;
+  border: 2px solid #444;
+}
+
+.score-section {
+  width: var(--panel-width);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  flex-shrink: 0;
+}
+
+.game-title {
+  font-size: clamp(1.1rem, 4vw, 1.5rem);
+  letter-spacing: 0.2em;
+  text-align: center;
+  color: #e94560;
+}
+
+.next-panel h2,
+.score-panel h2 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #888;
+  margin-bottom: 0.5rem;
+}
+
+#next-piece {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  background-color: #000;
+  border: 2px solid #444;
+}
+
+.score-value {
+  font-size: clamp(1.25rem, 5vw, 1.75rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 모바일: 보드 아래에 정보 패널 배치 */
+@media (max-width: 640px) {
+  .game-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .score-section {
+    width: var(--board-width);
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+
+  .game-title {
+    grid-column: 1 / -1;
+  }
+
+  .next-panel {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  #next-piece {
+    max-width: 100px;
+  }
+}
